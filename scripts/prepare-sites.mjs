@@ -1,4 +1,5 @@
 import { mkdir, writeFile } from 'node:fs/promises'
+import { URL } from 'node:url'
 
 const worker = `export default {
   async fetch(request, env) {

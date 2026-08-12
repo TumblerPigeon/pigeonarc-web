@@ -28,13 +28,13 @@
             target="_blank"
             rel="noreferrer"
           >
-            TumblerPigeon <span aria-hidden="true">↗</span>
+            TumblerPigeon <span aria-hidden="true">&#8599;</span>
           </a>
         </div>
       </div>
     </div>
     <div class="container site-footer__bottom">
-      <p>© 2026 PigeonArc</p>
+      <p>&copy; 2026 PigeonArc</p>
       <p>Independent games &amp; software</p>
     </div>
   </footer>

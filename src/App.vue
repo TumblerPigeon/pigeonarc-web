@@ -17,13 +17,6 @@ import StudioSection from './components/StudioSection.vue'
     >
       <div class="container hero__inner">
         <div class="hero__content">
-          <img
-            class="hero__logo"
-            src="/PA_Logo_Horizontal.png"
-            alt="PigeonArc"
-            width="843"
-            height="278"
-          >
           <p class="eyebrow">
             Independent games &amp; software
           </p>
@@ -49,12 +42,6 @@ import StudioSection from './components/StudioSection.vue'
         </div>
 
         <ArcVisual />
-      </div>
-      <div
-        class="hero__edge"
-        aria-hidden="true"
-      >
-        Scroll to explore <span>↓</span>
       </div>
     </section>
 

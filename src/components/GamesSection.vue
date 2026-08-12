@@ -9,17 +9,10 @@ const featuredArtwork = '/cursed-counter-artwork.png'
     aria-labelledby="games-title"
   >
     <div class="container">
-      <div class="section-heading section-heading--pixels">
-        <p class="eyebrow">
-          Selected work
-        </p>
+      <div class="section-heading">
         <h2 id="games-title">
           Games
         </h2>
-        <span
-          class="heading-pixels"
-          aria-hidden="true"
-        ><i /><i /><i /></span>
       </div>
 
       <article class="featured-game">
@@ -40,9 +33,6 @@ const featuredArtwork = '/cursed-counter-artwork.png'
 
         <div class="featured-game__details">
           <div>
-            <p class="featured-game__number">
-              Project 01
-            </p>
             <h3>Cursed<br>Counter</h3>
           </div>
           <p class="status">
