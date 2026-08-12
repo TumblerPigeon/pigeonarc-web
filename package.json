@@ -1,0 +1,27 @@
+{
+  "name": "pigeonarc-website",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build && node scripts/prepare-sites.mjs",
+    "lint": "eslint .",
+    "typecheck": "vue-tsc -b"
+  },
+  "dependencies": {
+    "@vitejs/plugin-vue": "latest",
+    "vite": "latest",
+    "vue": "latest"
+  },
+  "devDependencies": {
+    "@vue/tsconfig": "latest",
+    "@eslint/js": "latest",
+    "eslint": "latest",
+    "eslint-plugin-vue": "latest",
+    "typescript": "latest",
+    "typescript-eslint": "latest",
+    "vue-eslint-parser": "latest",
+    "vue-tsc": "latest"
+  }
+}
