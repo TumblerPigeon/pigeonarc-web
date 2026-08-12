@@ -183,6 +183,7 @@ a:focus-visible {
 }
 
 .hero__inner {
+  position: relative;
   display: grid;
   min-height: calc(min(780px, 100svh) - 4.75rem);
   align-items: stretch;
@@ -276,13 +277,14 @@ a:focus-visible {
 }
 
 .arc-visual {
-  position: relative;
+  position: absolute;
+  top: -9rem;
+  right: -4rem;
   width: min(112%, 46rem);
   aspect-ratio: 3 / 2;
   align-self: start;
   justify-self: end;
-  margin-top: clamp(-2rem, -2vw, -0.75rem);
-  margin-right: -9%;
+  margin: 0;
 }
 
 .arc-visual img {
@@ -534,11 +536,11 @@ a:focus-visible {
   padding-block: 1rem;
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
-  font-family: var(--display);
-  font-size: clamp(1.55rem, 2.8vw, 2.8rem);
-  font-weight: 750;
-  letter-spacing: -0.045em;
-  line-height: 1;
+  font-family: var(--body);
+  font-size: clamp(1.45rem, 2.25vw, 2.25rem);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  line-height: 1.15;
   transition: color 180ms ease, border-color 180ms ease;
 }
 
@@ -634,6 +636,9 @@ a:focus-visible {
   }
 
   .arc-visual {
+    position: relative;
+    top: auto;
+    right: auto;
     width: min(82%, 34rem);
     margin: -2rem -5% -3rem auto;
   }
@@ -787,7 +792,7 @@ a:focus-visible {
 
   .contact__email {
     font-size: clamp(1.1rem, 5.4vw, 1.65rem);
-    letter-spacing: -0.035em;
+    letter-spacing: 0.01em;
   }
 
   .site-footer__grid {

@@ -12,6 +12,7 @@ import StudioSection from './components/StudioSection.vue'
 
   <main>
     <section
+      id="top"
       class="hero"
       aria-labelledby="hero-title"
     >

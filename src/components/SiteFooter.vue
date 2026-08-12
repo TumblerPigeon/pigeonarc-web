@@ -22,7 +22,7 @@
           <a href="#contact">Contact</a>
         </div>
         <div>
-          <p>Elsewhere</p>
+          <p>Others</p>
           <a
             href="https://tumblerpigeon.com/"
             target="_blank"

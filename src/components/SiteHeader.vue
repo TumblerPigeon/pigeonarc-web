@@ -8,7 +8,6 @@ const links = [
 
 <template>
   <header
-    id="top"
     class="site-header"
   >
     <nav
