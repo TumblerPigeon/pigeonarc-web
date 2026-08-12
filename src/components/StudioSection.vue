@@ -25,5 +25,9 @@
         </p>
       </div>
     </div>
+    <div
+      class="ambient-shape ambient-shape--studio"
+      aria-hidden="true"
+    />
   </section>
 </template>

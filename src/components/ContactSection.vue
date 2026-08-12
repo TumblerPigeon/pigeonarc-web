@@ -18,5 +18,9 @@
         <span>contact@pigeonarc.com</span>
       </a>
     </div>
+    <div
+      class="ambient-shape ambient-shape--contact"
+      aria-hidden="true"
+    />
   </section>
 </template>

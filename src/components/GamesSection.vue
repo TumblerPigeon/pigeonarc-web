@@ -1,5 +1,5 @@
 <script setup lang="ts">
-const featuredArtwork = '/cursed-counter-artwork.png'
+const featuredArtwork = '/Wallpaper_Cursed_Counter.png'
 </script>
 
 <template>
@@ -23,17 +23,18 @@ const featuredArtwork = '/cursed-counter-artwork.png'
             width="1600"
             height="900"
           >
-          <div
-            class="featured-game__index"
-            aria-hidden="true"
-          >
-            01
-          </div>
         </div>
 
         <div class="featured-game__details">
           <div>
             <h3>Cursed<br>Counter</h3>
+            <p class="featured-game__description">
+              Cursed Counter is a supernatural shop game about buying
+              suspicious antiques, figuring out what’s wrong with them, and
+              selling them before they ruin your business. Every cursed item
+              is a risk, a problem, and sometimes a very questionable
+              investment opportunity.
+            </p>
           </div>
           <p class="status">
             <span aria-hidden="true" />Coming soon
@@ -41,5 +42,9 @@ const featuredArtwork = '/cursed-counter-artwork.png'
         </div>
       </article>
     </div>
+    <div
+      class="ambient-shape ambient-shape--games"
+      aria-hidden="true"
+    />
   </section>
 </template>
