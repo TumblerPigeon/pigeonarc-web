@@ -21,7 +21,7 @@ onMounted(async () => {
   }
 
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)')
-  const compactViewport = window.matchMedia('(max-width: 760px)')
+  const compactViewport = window.matchMedia('(max-width: 768px)')
   const scene = new THREE.Scene()
   const camera = new THREE.PerspectiveCamera(33, 1, 0.1, 50)
   camera.position.set(0, 0, 8.2)
@@ -50,6 +50,7 @@ onMounted(async () => {
   const root = new THREE.Group()
   root.rotation.set(-0.13, -0.16, -0.1)
   root.position.set(0.1, 0.02, 0)
+  root.scale.setScalar(compactViewport.matches ? 0.88 : 1)
   scene.add(root)
 
   const graphite = new THREE.MeshStandardMaterial({
