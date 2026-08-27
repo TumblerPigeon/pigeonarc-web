@@ -1,14 +1,32 @@
 <script setup lang="ts">
+import { onBeforeUnmount, onMounted, ref } from 'vue'
+
 const links = [
   { label: 'Games', href: '#games' },
   { label: 'Studio', href: '#studio' },
   { label: 'Contact', href: '#contact' },
 ]
+
+const isScrolled = ref(false)
+
+const updateHeader = () => {
+  isScrolled.value = window.scrollY > 24
+}
+
+onMounted(() => {
+  updateHeader()
+  window.addEventListener('scroll', updateHeader, { passive: true })
+})
+
+onBeforeUnmount(() => {
+  window.removeEventListener('scroll', updateHeader)
+})
 </script>
 
 <template>
   <header
     class="site-header"
+    :class="{ 'site-header--scrolled': isScrolled }"
   >
     <nav
       class="container site-header__inner"
@@ -33,7 +51,8 @@ const links = [
           :key="link.href"
           :href="link.href"
         >
-          {{ link.label }}
+          <span>{{ link.label }}</span>
+          <i aria-hidden="true" />
         </a>
       </div>
     </nav>

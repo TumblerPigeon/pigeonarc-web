@@ -16,6 +16,15 @@ export default tseslint.config(
         parser: tseslint.parser,
         extraFileExtensions: ['.vue'],
       },
+      globals: {
+        document: 'readonly',
+        HTMLDivElement: 'readonly',
+        HTMLElement: 'readonly',
+        IntersectionObserver: 'readonly',
+        PointerEvent: 'readonly',
+        ResizeObserver: 'readonly',
+        window: 'readonly',
+      },
     },
     rules: {
       'vue/multi-word-component-names': 'off',

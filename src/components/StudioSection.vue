@@ -4,8 +4,12 @@
     class="section studio"
     aria-labelledby="studio-title"
   >
+    <div
+      class="studio__arc"
+      aria-hidden="true"
+    />
     <div class="container studio__grid">
-      <div>
+      <div data-reveal="studio">
         <p class="eyebrow">
           Studio
         </p>
@@ -14,7 +18,10 @@
         </h2>
       </div>
 
-      <div class="studio__copy">
+      <div
+        class="studio__copy"
+        data-reveal="studio"
+      >
         <p>
           PigeonArc is an independent studio making games, software, and the
           occasional strange experiment.
@@ -25,9 +32,5 @@
         </p>
       </div>
     </div>
-    <div
-      class="ambient-shape ambient-shape--studio"
-      aria-hidden="true"
-    />
   </section>
 </template>

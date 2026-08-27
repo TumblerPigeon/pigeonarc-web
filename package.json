@@ -10,13 +10,15 @@
     "typecheck": "vue-tsc -b"
   },
   "dependencies": {
+    "@types/three": "^0.185.4",
     "@vitejs/plugin-vue": "latest",
+    "three": "^0.185.1",
     "vite": "latest",
     "vue": "latest"
   },
   "devDependencies": {
-    "@vue/tsconfig": "latest",
     "@eslint/js": "latest",
+    "@vue/tsconfig": "latest",
     "eslint": "latest",
     "eslint-plugin-vue": "latest",
     "typescript": "latest",

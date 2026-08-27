@@ -4,7 +4,14 @@
     class="section contact"
     aria-labelledby="contact-title"
   >
-    <div class="container contact__inner">
+    <div
+      class="contact__arc"
+      aria-hidden="true"
+    />
+    <div
+      class="container contact__inner"
+      data-reveal="mask"
+    >
       <p class="eyebrow">
         Contact
       </p>
@@ -16,11 +23,11 @@
         href="mailto:contact@pigeonarc.com"
       >
         <span>contact@pigeonarc.com</span>
+        <i aria-hidden="true" />
+        <b aria-hidden="true" />
+        <b aria-hidden="true" />
+        <b aria-hidden="true" />
       </a>
     </div>
-    <div
-      class="ambient-shape ambient-shape--contact"
-      aria-hidden="true"
-    />
   </section>
 </template>
